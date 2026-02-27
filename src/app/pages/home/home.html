@@ -1,5 +1,13 @@
-<section>
+@if (content && content.length > 0) {
   <app-title [title]="'Home'"></app-title>
-  <app-card [cardProps]="{ title: 'Sample Title', article: 'Sample article content.', buttonLabel: 'Sample Button'}"></app-card>
-  <app-card [cardProps]="{ title: 'Sample Title 2', article: 'Sample article content 2.', buttonLabel: 'Sample Button 2'}"></app-card>
-</section>
+  @for (item of content; track $index) {
+    <app-card
+      [cardProps]="{
+        title: item.title,
+        article: item.article,
+        buttonLabel: item.buttonLabel,
+      }"
+      (onClick)="handleClick($event)"
+    ></app-card>
+  }
+}

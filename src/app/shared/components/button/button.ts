@@ -1,4 +1,4 @@
-import { Component, Input} from '@angular/core';
+import { Component, EventEmitter, Input, Output} from '@angular/core';
 
 @Component({
   selector: 'app-button',
@@ -8,4 +8,9 @@ import { Component, Input} from '@angular/core';
 })
 export class Button {
   @Input() label: string = '';
+  @Output() onClick = new EventEmitter();
+
+  handleClick() {
+    this.onClick.emit(this.label);
+  }
 }

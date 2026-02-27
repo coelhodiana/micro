@@ -1,11 +1,6 @@
-import { Component, Input } from '@angular/core';
+import { Component, EventEmitter, Input, Output } from '@angular/core';
 import { Button } from '../button/button';
-
-type CardProps = {
-  title: string;
-  article: string;
-  buttonLabel: string;
-}
+import { CardProps } from './card.interface';
 
 @Component({
   selector: 'app-card',
@@ -19,4 +14,9 @@ export class Card {
     article: '',
     buttonLabel: ''
   };
+  @Output() onClick = new EventEmitter();
+
+  handleClick(label: string) {
+    this.onClick.emit(label);
+  }
 }

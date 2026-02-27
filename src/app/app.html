@@ -1,8 +1,7 @@
-@if(showHome) {
-  <app-home></app-home>
+@if (showHome) {
+  <app-home (onButtonClick)="handleButtonClick($event)" [content]="content()"></app-home>
 }
 
-@if(showPedagio) {
-  <app-pedagio></app-pedagio>
+@if (showPedagio) {
+  <app-pedagio (onButtonClick)="handleButtonClick($event)"></app-pedagio>
 }
-

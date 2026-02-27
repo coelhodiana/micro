@@ -1,4 +1,4 @@
 <section>
   <app-title [title]="'Pedágio'"></app-title>
-  <app-card [cardProps]="{ title: 'Informações do Pedágio', article: 'Detalhes sobre o pedágio local.', buttonLabel: 'Saiba Mais'}"></app-card>
+  <app-card [cardProps]="{ title: 'Informações do Pedágio', article: 'Detalhes sobre o pedágio local.', buttonLabel: 'Saiba Mais'}" (onClick)="handleClick($event)"></app-card>
 </section>
