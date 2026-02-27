@@ -1,0 +1,21 @@
+<form [formGroup]="formulario">
+  <div class="radio-group">
+    <span>Possui imóvel?</span>
+    @for (opcao of opcoes; track opcao.valor) {
+      <label>
+        <input type="radio" formControlName="possuiImovel" [value]="opcao.valor" />
+        {{ opcao.label }}
+      </label>
+    }
+  </div>
+
+  <div class="radio-group">
+    <span>Qual é o valor do patrimônio?</span>
+    @for (opcao of opcoes; track opcao.valor) {
+      <label>
+        <input type="radio" formControlName="valorPatrimonio" [value]="opcao.valor" />
+        {{ opcao.label }}
+      </label>
+    }
+  </div>
+</form>

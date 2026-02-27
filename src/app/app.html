@@ -1,7 +1,23 @@
-@if (showHome) {
+<app-button label="Bens" (onClick)="changePage('bens')"></app-button>
+<app-button label="Exploração" (onClick)="changePage('exploracao')"></app-button>
+<app-button label="Decisão" (onClick)="changePage('decisao')"></app-button>
+
+@if (showHome()) {
   <app-home (onButtonClick)="handleButtonClick($event)" [content]="content()"></app-home>
 }
 
-@if (showPedagio) {
+@if (showPedagio()) {
   <app-pedagio (onButtonClick)="handleButtonClick($event)"></app-pedagio>
+}
+
+@if (showBens()) {
+  <app-bens></app-bens>
+}
+
+@if (showExploracao()) {
+  <app-exploracao></app-exploracao>
+}
+
+@if (showDecisao()) {
+  <app-decisao></app-decisao>
 }

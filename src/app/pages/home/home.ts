@@ -1,18 +1,17 @@
 import { Card } from './../../shared/components/card/card';
-import { Component, EventEmitter, Output, Input } from '@angular/core';
+import { Component, input, output } from '@angular/core';
 import { Title } from '../../shared/components/title/title';
 import { CardProps } from '../../shared/components/card/card.interface';
-import { CommonModule } from '@angular/common';
 
 @Component({
   selector: 'app-home',
-  imports: [Card, Title, CommonModule],
+  imports: [Card, Title],
   templateUrl: './home.html',
   styleUrl: './home.scss',
 })
 export class Home {
-  @Input() content: CardProps[] = [];
-  @Output() onButtonClick = new EventEmitter<any>();
+  content = input<CardProps[]>([]);
+  onButtonClick = output<any>();
 
   handleClick(label: string) {
     this.onButtonClick.emit({

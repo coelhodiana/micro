@@ -1,0 +1,21 @@
+<form [formGroup]="formulario">
+  <div class="radio-group">
+    <span>Qual é o objetivo?</span>
+    @for (opcao of opcoes; track opcao.valor) {
+      <label>
+        <input type="radio" formControlName="objetivo" [value]="opcao.valor" />
+        {{ opcao.label }}
+      </label>
+    }
+  </div>
+
+  <div class="radio-group">
+    <span>Qual é o prazo (em meses)?</span>
+    @for (opcao of opcoes; track opcao.valor) {
+      <label>
+        <input type="radio" formControlName="prazoMeses" [value]="opcao.valor" />
+        {{ opcao.label }}
+      </label>
+    }
+  </div>
+</form>

@@ -1,0 +1,54 @@
+<form [formGroup]="formulario">
+  <app-bens />
+  <app-exploracao />
+
+  <div class="radio-group">
+    <span>Foi aprovado pelo cliente?</span>
+    @for (opcao of opcoes; track opcao.valor) {
+      <label>
+        <input type="radio" formControlName="aprovado" [value]="opcao.valor" />
+        {{ opcao.label }}
+      </label>
+    }
+  </div>
+
+  <div class="radio-group">
+    <span>O limite e razoavel?</span>
+    @for (opcao of opcoes; track opcao.valor) {
+      <label>
+        <input type="radio" formControlName="limiteSugerido" [value]="opcao.valor" />
+        {{ opcao.label }}
+      </label>
+    }
+  </div>
+
+  <div class="radio-group">
+    <span>A taxa de juros foi revisada?</span>
+    @for (opcao of opcoes; track opcao.valor) {
+      <label>
+        <input type="radio" formControlName="taxaJuros" [value]="opcao.valor" />
+        {{ opcao.label }}
+      </label>
+    }
+  </div>
+
+  <div class="radio-group">
+    <span>A observacao foi considerada?</span>
+    @for (opcao of opcoes; track opcao.valor) {
+      <label>
+        <input type="radio" formControlName="observacao" [value]="opcao.valor" />
+        {{ opcao.label }}
+      </label>
+    }
+  </div>
+
+  <div class="radio-group">
+    <span>O gerente aprovou?</span>
+    @for (opcao of opcoes; track opcao.valor) {
+      <label>
+        <input type="radio" formControlName="codigoGerente" [value]="opcao.valor" />
+        {{ opcao.label }}
+      </label>
+    }
+  </div>
+</form>

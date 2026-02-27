@@ -1,4 +1,4 @@
-import { Component, Input } from '@angular/core';
+import { Component, input } from '@angular/core';
 
 @Component({
   selector: 'app-title',
@@ -7,5 +7,5 @@ import { Component, Input } from '@angular/core';
   styleUrl: './title.scss',
 })
 export class Title {
-  @Input() title: string = '';
+  title = input<string>('');
 }

@@ -57,3 +57,14 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+## Documentation
+
+Project rules and guides live in the root docs folder:
+
+- [docs/boas-praticas-engenharia.md](docs/boas-praticas-engenharia.md)
+- [docs/patterns.md](docs/patterns.md)
+- [docs/estilos.md](docs/estilos.md)
+- [docs/typescript.md](docs/typescript.md)
+- [docs/checklist-code-review.md](docs/checklist-code-review.md)
+- [docs/microfrontend-angular.md](docs/microfrontend-angular.md)
